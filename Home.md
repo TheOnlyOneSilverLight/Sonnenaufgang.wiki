@@ -12,7 +12,7 @@
 
 * [[Riolean]] - verstorbene Kronprinzessin Saleicas
 
-* [[Renec]] - Bastard von Sarimés verstorbenen Gatten
+* [[Renec]] - Bastard von Sarimés verstorbenen Gatte
 
 * [[Lavay]] - So ein Mädle halt
 
