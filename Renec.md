@@ -10,9 +10,9 @@ Renec hat als er jünger war oft im Stall geholfen und eine gute Beziehung zum S
 Er spricht Kasira und Saleicanisch, kann aber nur letzteres Lesen und schreiben. Er kann reiten, einfaches Tanzen und die Grundzüge vom Schwertkampf, hat darin doch keine Übung. All das hat er durch [[Sieva]]s Hilfe lernen dürfen.
 
 *Ziele:*
-Lange hatte er kein Ziel und war in seiner Liebe zu [[Sieva]] wunschlos glücklich. 
+Lange hatte er kein Ziel und war in seiner Liebe zu [[Sieva]] wunschlos glücklich.
 
-Nach dem Tod seines Vaters ist sein Ziel, dass Sarimé eine gute Gräfin wird und der Wunsch des Volkes erfüllt wird: Merandila soll wieder ein eigenständiges Königreich werden und die Religion zur Hellen ausgeübt werden dürfen.
+Von [[Arham]] ließ er sich manipulieren und den Auftrag geben, [[Sarimé]] eine Liebesbeziehung vorzuspielen um sie steuern zu können.
 
 *Ängste:* 
 Er hat enorme Schuldgefühle von [[Sieva]]s Selbstmord.
